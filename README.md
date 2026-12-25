@@ -30,7 +30,6 @@ const ayush = {
 <div align="center">
 <a href="https://www.linkedin.com/in/ayush-singh-9920a1316/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:singhayush6872@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Ayush1519&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 </div>
 
 <h2 align="center">⚡ What I’m building ⚡</h2>
